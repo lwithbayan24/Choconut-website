@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ChocoNuts — delicious chocolate, premium nuts and thoughtful treats for every moment.">
+  <meta name="theme-color" content="#2b160f">
+  <title>ChocoNuts | Little Bites, Big Happiness</title>
+  <style>
+    :root{--ink:#2b160f;--brown:#512b20;--cream:#fff8ed;--gold:#d8a45d;--muted:#806b60;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#fff8edf2;backdrop-filter:blur(12px);border-bottom:1px solid #eadccd}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;font-size:1.55rem;letter-spacing:-1px}.brand span{color:#b87537}
+    .links{display:flex;gap:28px;font-size:.93rem;font-weight:650}.links a:hover{color:#a35f2c}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;padding:12px 20px;border-radius:999px;font-weight:750;border:0;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{background:#75402b;transform:translateY(-2px)}
+    .hero{padding:76px 0 84px;background:radial-gradient(circle at 80% 30%,#f4d7a8 0,transparent 30%),linear-gradient(115deg,#fff8ed,#f7e8d3)}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:48px}.eyebrow{display:inline-block;color:#92552e;text-transform:uppercase;letter-spacing:2px;font-size:.75rem;font-weight:850}
+    h1{font-size:clamp(3rem,6vw,5.5rem);line-height:.99;letter-spacing:-4px;margin:18px 0 22px;max-width:650px}h1 em{font-style:normal;color:#a75e2c}
+    .hero p{max-width:510px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap;margin-top:28px}.btn.light{background:transparent;color:var(--ink);border:1px solid #cdb9a6}.btn.light:hover{background:#fff}
+    .hero-photo{height:470px;border-radius:34px;background:linear-gradient(0deg,#2b160f55,#2b160f00 55%),url('https://images.unsplash.com/photo-1548907040-4d42e3f8a8a7?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:0 24px 70px #61391f2b;position:relative}
+    .photo-note{position:absolute;bottom:22px;left:22px;color:#fff;font-weight:800;font-size:1.15rem}
+    .trust{padding:22px 0;background:#2b160f;color:#fff;}.trust-row{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;font-size:.9rem;font-weight:650}.trust span{color:#f0c98f;margin-right:7px}
+    section{padding:84px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-1.5px;line-height:1.1;margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:#fff;border:1px solid #eee1d2;border-radius:22px;overflow:hidden;transition:.25s}.product:hover{transform:translateY(-6px);box-shadow:0 18px 38px #4d28131a}.product-img{height:220px;background-size:cover;background-position:center}.p1{background-image:url('https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=900&q=85')}.p2{background-image:url('https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=900&q=85')}.p3{background-image:url('https://images.unsplash.com/photo-1511381939415-e440154a37ec?auto=format&fit=crop&w=900&q=85')}
+    .product-info{padding:22px}.product-info h3{margin:0 0 6px;font-size:1.18rem}.product-info p{margin:0 0 17px;color:var(--muted);font-size:.92rem}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}.price{font-weight:900;color:#92552e}.small-btn{border:0;background:#f3e5d4;color:#512b20;border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer}.small-btn:hover{background:#e9d2b7}
+    .story{background:#f2e3d1}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.story-img{min-height:390px;border-radius:28px;background:url('https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=1100&q=85') center/cover}.story h2{font-size:clamp(2.2rem,4vw,3.4rem);line-height:1.05;letter-spacing:-1.5px;margin:14px 0}.story p{color:var(--muted)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.feature{padding:26px;background:#fff;border-radius:20px;border:1px solid #eee1d2}.feature .emoji{font-size:1.8rem}.feature h3{margin:12px 0 4px}.feature p{color:var(--muted);font-size:.93rem;margin:0}
+    .contact{background:#2b160f;color:#fff;text-align:center}.contact p{color:#e2cbbb;max-width:560px;margin:0 auto 25px}.contact .section-head{margin-bottom:24px}.contact .section-head p{color:#e2cbbb}.contact .eyebrow{color:#f0c98f}
+    footer{padding:25px 0;background:#1c100c;color:#d8c5b7;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.story-grid{grid-template-columns:1fr}.hero{padding:55px 0}.hero-photo{height:340px}.products,.features{grid-template-columns:1fr 1fr}.links{display:none}h1{letter-spacing:-2px}}
+    @media(max-width:540px){.products,.features{grid-template-columns:1fr}.nav{height:66px}.nav-cta{padding:10px 15px;font-size:.85rem}.wrap{width:min(100% - 30px,1120px)}section{padding:65px 0}.hero-photo{height:290px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">Choco<span>Nuts</span> ✦</a>
+  <nav class="links"><a href="#home">Home</a><a href="#products">Our treats</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+  <a class="nav-cta" href="#products">Explore treats ↗</a>
+</div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap hero-grid">
+    <div><span class="eyebrow">A little joy in every bite</span><h1>Good days start with <em>ChocoNuts.</em></h1>
+      <p>Discover feel-good treats made for sharing, gifting, and those just-one-more-bite moments. Rich chocolate, delightful crunch, and a whole lot of happiness.</p>
+      <div class="actions"><a class="btn" href="#products">Discover our treats</a><a class="btn light" href="#story">Meet ChocoNuts</a></div>
+    </div><div class="hero-photo"><div class="photo-note">Made to make you smile. ♡</div></div>
+  </div></section>
+  <div class="trust"><div class="wrap trust-row"><div><span>✦</span> Delightful ingredients</div><div><span>✦</span> Made for sharing</div><div><span>✦</span> A treat for every moment</div></div></div>
+  <section id="products"><div class="wrap"><div class="section-head"><span class="eyebrow">The good stuff</span><h2>Meet your new favourites</h2><p>A little collection of chocolatey, crunchy happiness. Replace these demo items and prices with your real products.</p></div>
+    <div class="products">
+      <article class="product"><div class="product-img p1"></div><div class="product-info"><h3>Classic Choco Bites</h3><p>Rich, smooth chocolate for your everyday sweet moment.</p><div class="product-bottom"><span class="price">৳ 350 <small>*demo</small></span><button class="small-btn" onclick="order('Classic Choco Bites')">Order now ↗</button></div></div></article>
+      <article class="product"><div class="product-img p2"></div><div class="product-info"><h3>Crunchy Nut Mix</h3><p>A satisfying mix of nutty crunch and wholesome goodness.</p><div class="product-bottom"><span class="price">৳ 450 <small>*demo</small></span><button class="small-btn" onclick="order('Crunchy Nut Mix')">Order now ↗</button></div></div></article>
+      <article class="product"><div class="product-img p3"></div><div class="product-info"><h3>ChocoNut Gift Box</h3><p>A thoughtful little box to make someone's day sweeter.</p><div class="product-bottom"><span class="price">৳ 650 <small>*demo</small></span><button class="small-btn" onclick="order('ChocoNut Gift Box')">Order now ↗</button></div></div></article>
+    </div>
+  </div></section>
+  <section class="story" id="story"><div class="wrap story-grid"><div class="story-img"></div><div><span class="eyebrow">A sweet little story</span><h2>Small treats.<br>Big happiness.</h2><p>At ChocoNuts, we believe life's little moments deserve something delicious. From a quiet afternoon snack to a gift for someone special, we're here to add a little sweetness to your day.</p><a class="btn" href="#contact">Say hello</a></div></div></section>
+  <section><div class="wrap"><div class="section-head"><span class="eyebrow">Why ChocoNuts</span><h2>Made for your happy moments</h2><p>Use this space to share the real promises and values of your brand.</p></div><div class="features">
+    <div class="feature"><div class="emoji">🍫</div><h3>Chocolate love</h3><p>Sweet moments begin with a little chocolate joy.</p></div>
+    <div class="feature"><div class="emoji">🥜</div><h3>Crunch you love</h3><p>A delightful crunch to make every bite memorable.</p></div>
+    <div class="feature"><div class="emoji">🎁</div><h3>Share the joy</h3><p>Lovely treats for gifting, sharing, and celebrating.</p></div>
+  </div></div></section>
+  <section class="contact" id="contact"><div class="wrap"><div class="section-head"><span class="eyebrow">Let's make life sweeter</span><h2>Have a question or want to order?</h2><p>Message us and we'll be happy to help. Add your real WhatsApp number before publishing.</p></div><a class="btn" href="#" onclick="contactUs(event)">Chat with ChocoNuts on WhatsApp ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><div>© <span id="year"></span> ChocoNuts. All rights reserved.</div><div>Made with ♥ for chocolate lovers.</div></div></footer>
+<script>
+  // IMPORTANT: Replace this with your WhatsApp number, country code first, digits only.
+  // Bangladesh example format: 8801XXXXXXXXX (do not include +, spaces or dashes).
+  const WHATSAPP_NUMBER = "8801XXXXXXXXX";
+  function openWhatsApp(message){
+    if(WHATSAPP_NUMBER.includes("X")){alert("Please add your WhatsApp number in index.html first. Search for WHATSAPP_NUMBER.");return;}
+    window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+  }
+  function order(product){openWhatsApp("Hello ChocoNuts! I would like to order: "+product+". Please share the details.");}
+  function contactUs(event){event.preventDefault();openWhatsApp("Hello ChocoNuts! I'd like to know more about your products.");}
+  document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
